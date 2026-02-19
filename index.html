@@ -106,24 +106,7 @@ footer {
 }
 </style>
 
-<script>
-let countdown = 5;
-let redirectUrl = "https://wa.me/918766212530";
 
-function startCountdown() {
-    let counter = document.getElementById("countdown");
-    let timer = setInterval(function () {
-        countdown--;
-        counter.innerText = countdown;
-        if (countdown <= 0) {
-            clearInterval(timer);
-            window.location.href = redirectUrl;
-        }
-    }, 1000);
-}
-
-window.onload = startCountdown;
-</script>
 
 </head>
 <body>
